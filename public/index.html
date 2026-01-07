@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Belajar Web - Backend</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Belajar Web</h1>
+    <p>Dari Nol Jadi Pro</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#">Beranda</a></li>
+        <li><a href="#">Artikel</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+    </ul>
+</nav>
+
+<main>
+    <article>
+        <h2>Apa itu Back-End?</h2>
+        <p>
+            Back-End bertugas memproses data, menangani request,
+            dan mengirim response ke client.
+        </p>
+    </article>
+
+    <section id="kontak">
+        <h2>Hubungi Kami</h2>
+
+        <form action="/contact" method="POST">
+            <label>Nama:</label><br>
+            <input type="text" name="name" required><br><br>
+
+            <label>Pesan:</label><br>
+            <textarea name="message" rows="5" required></textarea><br><br>
+
+            <button type="submit">Kirim Pesan</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 Belajar Web</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
